@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="Array/Array.csproj" />
+  <Project Path="firstApp1/firstApp1.csproj" />
+  <Project Path="input/input.csproj" />
+  <Project Path="SolveChallenge1/SolveChallenge1.csproj" />
+  <Project Path="SolveChallenge2/SolveChallenge2.csproj" />
+  <Project Path="Variable/Variable.csproj" />
+</Solution>
